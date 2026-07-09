@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Furkan! 🎮
 
-<!--
-**sfurkanuykusuz/sfurkanuykusuz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm interested in **game development**, **interactive systems**, and creating engaging player experiences.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Game Engines:** Unity, Unreal Engine
+- **Languages:** C#, C++
+- **Scripting:** Unity Visual Scripting, Unreal Engine Blueprints
+- **Concepts:** Game Design, Interactive Systems, UI/UX, Player Experience
+
+### 🚀 Current Focus & Goals
+
+- Building small, playable game projects to apply my knowledge.
+- Writing clean, modular, and maintainable code in C# and C++.
+- Improving my Unity and Unreal Engine skills.
+- Learning more about game systems, UI, and player experience.
+
+### 🌱 Learning Progress
+
+- Completing **Unity Learn** pathways and various online courses.
+- Practicing programming fundamentals through hands-on game development.
+- Exploring both code-based and visual scripting workflows.
